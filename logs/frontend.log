@@ -1,0 +1,124 @@
+
+up to date, audited 1513 packages in 6s
+
+151 packages are looking for funding
+  run `npm fund` for details
+
+34 vulnerabilities (4 low, 15 moderate, 15 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> LogiTrack@0.0.0 start
+> ng serve --disable-host-check --port 3000
+
+Node.js version v23.11.0 detected.
+Odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/releases/.
+Warning: Running a server with --disable-host-check is a security risk. See https://medium.com/webpack/webpack-dev-server-middleware-security-issues-1489d950874a for more information.
+- Generating browser application bundles (phase: setup)...
+✔ Browser application bundle generation complete.
+
+Initial Chunk Files   | Names         |  Raw Size
+vendor.js             | vendor        |   3.32 MB |
+styles.css, styles.js | styles        | 609.61 kB |
+polyfills.js          | polyfills     | 317.90 kB |
+main.js               | main          | 280.48 kB |
+scripts.js            | scripts       | 227.43 kB |
+runtime.js            | runtime       |   6.53 kB |
+
+| Initial Total |   4.73 MB
+
+Build at: 2025-05-31T08:12:41.606Z - Hash: cd4a9d8346f11258 - Time: 1499ms
+
+** Angular Live Development Server is listening on localhost:3000, open your browser on http://localhost:3000/ **
+
+
+✔ Compiled successfully.
+
+up to date, audited 1513 packages in 9s
+
+151 packages are looking for funding
+  run `npm fund` for details
+
+34 vulnerabilities (4 low, 15 moderate, 15 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> LogiTrack@0.0.0 start
+> ng serve --disable-host-check --port 3000
+
+Node.js version v23.11.0 detected.
+Odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/releases/.
+Warning: Running a server with --disable-host-check is a security risk. See https://medium.com/webpack/webpack-dev-server-middleware-security-issues-1489d950874a for more information.
+- Generating browser application bundles (phase: setup)...
+✔ Browser application bundle generation complete.
+
+Initial Chunk Files   | Names         |  Raw Size
+vendor.js             | vendor        |   3.32 MB |
+styles.css, styles.js | styles        | 609.61 kB |
+polyfills.js          | polyfills     | 317.90 kB |
+main.js               | main          | 280.48 kB |
+scripts.js            | scripts       | 227.43 kB |
+runtime.js            | runtime       |   6.53 kB |
+
+| Initial Total |   4.73 MB
+
+Build at: 2025-05-31T08:18:46.987Z - Hash: cd4a9d8346f11258 - Time: 1586ms
+
+** Angular Live Development Server is listening on localhost:3000, open your browser on http://localhost:3000/ **
+
+
+✔ Compiled successfully.
+
+up to date, audited 1513 packages in 7s
+
+151 packages are looking for funding
+  run `npm fund` for details
+
+34 vulnerabilities (4 low, 15 moderate, 15 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> LogiTrack@0.0.0 start
+> ng serve --disable-host-check --port 3000 --port 4200
+
+Node.js version v23.11.0 detected.
+Odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/releases/.
+Option 'port' has been specified multiple times. The value '4200' will be used.
+Warning: Running a server with --disable-host-check is a security risk. See https://medium.com/webpack/webpack-dev-server-middleware-security-issues-1489d950874a for more information.
+- Generating browser application bundles (phase: setup)...
+✔ Browser application bundle generation complete.
+
+Initial Chunk Files   | Names         |  Raw Size
+vendor.js             | vendor        |   3.32 MB |
+styles.css, styles.js | styles        | 609.61 kB |
+polyfills.js          | polyfills     | 317.90 kB |
+main.js               | main          | 280.48 kB |
+scripts.js            | scripts       | 227.43 kB |
+runtime.js            | runtime       |   6.53 kB |
+
+| Initial Total |   4.73 MB
+
+Build at: 2025-05-31T08:26:39.766Z - Hash: cd4a9d8346f11258 - Time: 3039ms
+
+** Angular Live Development Server is listening on localhost:4200, open your browser on http://localhost:4200/ **
+
+
+✔ Compiled successfully.
